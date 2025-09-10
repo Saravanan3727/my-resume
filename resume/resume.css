@@ -1,0 +1,113 @@
+.head
+{
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.simple{
+    display: flex;
+    border: 2px ;
+    width: 500px;
+    justify-content: space-between;
+}
+h2{
+    display: flex;
+    justify-content: center;
+}
+.paragraph{
+    border: 2px ;
+    width: 1000px;
+    padding-top: 50px;
+    padding-left: 50px;
+
+}
+.about{
+    display: flex;
+}
+.image{
+    width: 500px;
+    border: 2px ;
+    padding: 50px;
+
+    justify-content: right;
+}
+.skills{
+    border: 2px solid black;
+    width: 1000;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    
+}
+.skill2{
+    border: 2px solid black;
+    padding: 5px;
+    width: 200px;
+}
+
+.skill3{
+    border: 2px solid black;
+    padding: 5px;
+    width: 200px;
+}
+
+.skill1{
+    border: 2px solid black;
+    padding: 5px;
+    width: 200px;
+}
+h5{
+    display: flex;
+    justify-content: center;
+}
+h6{
+    display: flex;
+    justify-content: center;
+}
+p5{
+    display: flex;
+    justify-content: center;
+}
+.project{
+    border: 2px solid black;
+    width: 1000;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+.project1{
+    border: 2px solid black;
+    padding: 5px;
+    width: 200px;
+}
+
+.project2{
+    border: 2px solid black;
+    padding: 5px;
+    width: 200px;
+}
+
+.project3{
+    border: 2px solid black;
+    padding: 5px;
+    width: 200px;
+}
+.project4{
+    border: 2px solid black;
+    padding: 5px;
+    width: 200px;
+}
+
+P{
+    word-wrap: break-word;
+}
+.final{
+    border: 2px solid black;
+    width: 1000;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+justify-content:;
+}
+
